@@ -1,0 +1,20 @@
+# Arquivos compilados
+*.exe
+*.out
+*.o
+*.obj
+
+# Pastas de compilação
+build/
+bin/
+Debug/
+Release/
+
+# Configurações locais
+.vscode/
+.idea/
+.vs/
+
+# Arquivos temporários
+*.tmp
+*.log
