@@ -1,4 +1,4 @@
-#include "Aluno.hpp"
+#include "aluno.hpp"
 #include <iostream>
 
 Aluno::Aluno(const std::string& nome, const std::string& matricula, double notaFinal)
