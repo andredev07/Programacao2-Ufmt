@@ -1,0 +1,3 @@
+//Papel do Pessoa.h: Funciona como o contrato/interface da classe. Contém a estrutura da classe, declarações de atributos e protótipos de métodos, permitindo que outros arquivos saibam que recursos a classe oferece sem precisar saber como foram implementados.
+//Por que main.cpp inclui o cabeçalho: Para que o compilador saiba o tamanho do objeto Pessoa, quais os métodos disponíveis e verifique a sintaxe ao instanciar objetos ou chamar métodos dentro do main.
+//Função do Linker: O compilador gera arquivos objeto intermediários (.o ou .obj) para cada ficheiro .cpp. O linker une esses ficheiros objetos individuais num único ficheiro executável, associando as chamadas dos métodos feitas em main.o com as suas implementações reais contidas em Pessoa.o.
